@@ -31,6 +31,9 @@ const {
       rel="stylesheet"
     />
 
+    <!-- Netlify Identity (necesario para CMS) -->
+    <script is:inline src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
+
     <!-- Favicon (el cliente puede subir el suyo) -->
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   </head>
@@ -172,6 +175,19 @@ const {
       document
         .querySelectorAll(".fade-up")
         .forEach((el) => observer.observe(el));
+    </script>
+
+    <!-- Redirect tras login de Netlify Identity -->
+    <script is:inline>
+      if (window.netlifyIdentity) {
+        window.netlifyIdentity.on("init", user => {
+          if (!user) {
+            window.netlifyIdentity.on("login", () => {
+              document.location.href = "/admin/";
+            });
+          }
+        });
+      }
     </script>
   </body>
 </html>
