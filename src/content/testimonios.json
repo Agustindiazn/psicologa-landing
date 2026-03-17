@@ -1,0 +1,20 @@
+[
+  {
+    "nombre": "Valentina M.",
+    "iniciales": "VM",
+    "texto": "Empecé la terapia sin saber bien qué esperaba. Hoy puedo decir que fue la mejor decisión que tomé. Laura me ayudó a entenderme de una forma que nunca imaginé posible.",
+    "activo": true
+  },
+  {
+    "nombre": "Martín R.",
+    "iniciales": "MR",
+    "texto": "El espacio que crea Laura es único. Me sentí escuchado desde el primer momento, sin presiones. Recomiendo enormemente su trabajo.",
+    "activo": true
+  },
+  {
+    "nombre": "Camila T.",
+    "iniciales": "CT",
+    "texto": "Gracias a la terapia pude manejar mi ansiedad y recuperar las ganas de hacer cosas que había perdido. Un antes y un después.",
+    "activo": true
+  }
+]

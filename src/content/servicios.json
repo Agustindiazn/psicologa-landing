@@ -1,0 +1,30 @@
+[
+  {
+    "titulo": "Consulta individual",
+    "descripcion": "Sesiones personalizadas para trabajar ansiedad, depresión, autoestima, duelo o cualquier situación que estés atravesando.",
+    "icono": "🌿",
+    "orden": 1,
+    "activo": true
+  },
+  {
+    "titulo": "Terapia de pareja",
+    "descripcion": "Espacio para mejorar la comunicación, resolver conflictos y fortalecer el vínculo en momentos de crisis.",
+    "icono": "🤝",
+    "orden": 2,
+    "activo": true
+  },
+  {
+    "titulo": "Consulta online",
+    "descripcion": "Las mismas sesiones, desde donde estés. Por videollamada, con la misma calidad y confidencialidad.",
+    "icono": "💻",
+    "orden": 3,
+    "activo": true
+  },
+  {
+    "titulo": "Primera consulta de orientación",
+    "descripcion": "Una sesión inicial para conocernos, evaluar tu situación y definir si somos un buen match terapéutico.",
+    "icono": "☕",
+    "orden": 4,
+    "activo": true
+  }
+]

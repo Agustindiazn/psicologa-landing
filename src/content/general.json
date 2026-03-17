@@ -1,0 +1,12 @@
+{
+  "nombre": "Dra. Laura Gómez",
+  "titulo": "Psicóloga Clínica",
+  "matricula": "MN 12345",
+  "whatsapp": "5491112345678",
+  "email": "contacto@lauragomez.com.ar",
+  "direccion": "Av. Corrientes 1234, Piso 3, Of. 8",
+  "ciudad": "Buenos Aires",
+  "foto": "/images/foto-perfil.jpg",
+  "color_primario": "#7C9885",
+  "color_secundario": "#F0EBE3"
+}
