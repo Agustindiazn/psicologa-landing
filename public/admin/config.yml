@@ -1,0 +1,67 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "public/images"
+public_folder: "/images"
+
+collections:
+  - name: "config"
+    label: "Configuración del sitio"
+    files:
+      - label: "Datos generales"
+        name: "general"
+        file: "src/content/general.json"
+        fields:
+          - { label: "Nombre completo", name: "nombre", widget: "string" }
+          - { label: "Título profesional", name: "titulo", widget: "string", default: "Psicóloga Clínica" }
+          - { label: "Matrícula", name: "matricula", widget: "string" }
+          - { label: "Teléfono WhatsApp (solo números)", name: "whatsapp", widget: "string" }
+          - { label: "Email de contacto", name: "email", widget: "string" }
+          - { label: "Dirección", name: "direccion", widget: "string" }
+          - { label: "Ciudad", name: "ciudad", widget: "string" }
+          - { label: "Foto de perfil", name: "foto", widget: "image" }
+          - { label: "Color primario (hex)", name: "color_primario", widget: "string", default: "#7C9885" }
+          - { label: "Color secundario (hex)", name: "color_secundario", widget: "string", default: "#F0EBE3" }
+
+      - label: "Hero (sección principal)"
+        name: "hero"
+        file: "src/content/hero.json"
+        fields:
+          - { label: "Título principal", name: "titulo", widget: "string" }
+          - { label: "Subtítulo", name: "subtitulo", widget: "text" }
+          - { label: "Texto del botón", name: "cta_texto", widget: "string", default: "Reservá tu consulta" }
+          - { label: "Imagen de fondo", name: "imagen", widget: "image" }
+
+      - label: "Sobre mí"
+        name: "sobre"
+        file: "src/content/sobre.json"
+        fields:
+          - { label: "Título", name: "titulo", widget: "string", default: "Sobre mí" }
+          - { label: "Texto principal", name: "texto", widget: "markdown" }
+          - { label: "Años de experiencia", name: "anos_experiencia", widget: "number" }
+          - { label: "Cantidad de pacientes", name: "pacientes", widget: "string" }
+          - { label: "Formación destacada", name: "formacion", widget: "string" }
+
+  - name: "servicios"
+    label: "Servicios"
+    folder: "src/content/servicios"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { label: "Nombre del servicio", name: "titulo", widget: "string" }
+      - { label: "Descripción", name: "descripcion", widget: "text" }
+      - { label: "Ícono (emoji)", name: "icono", widget: "string" }
+      - { label: "Orden", name: "orden", widget: "number" }
+      - { label: "Activo", name: "activo", widget: "boolean", default: true }
+
+  - name: "testimonios"
+    label: "Testimonios"
+    folder: "src/content/testimonios"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { label: "Nombre (puede ser solo nombre de pila)", name: "nombre", widget: "string" }
+      - { label: "Testimonio", name: "texto", widget: "text" }
+      - { label: "Iniciales para avatar", name: "iniciales", widget: "string" }
+      - { label: "Activo", name: "activo", widget: "boolean", default: true }
